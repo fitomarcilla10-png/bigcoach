@@ -1,0 +1,8 @@
+const assert=require('assert');const C=require('../assets/shooting_core.js');
+const base={id:'a',date:'2027-02-01',session:'S01',profile:'Juvenil avanzado',environment:'Práctica',protocol:'Control-v1',state:'Fresco',pressure:'Sin oposición',type:'T2',zone:'Frontal',distance:3,attempts:1,made:1,note:''};
+assert(C.valid(base));assert(!C.valid({...base,made:2}));assert(!C.valid({...base,attempts:0}));assert(!C.valid({...base,attempts:1.5}));assert(!C.valid({...base,made:-1}));assert(!C.valid({...base,date:'2027-02-30'}));assert(!C.valid({...base,type:'TL'}));assert(C.valid({...base,type:'TL',zone:'Libre'}));assert(!C.valid({...base,profile:'cualquiera'}));
+const rows=[base,{...base,id:'b',attempts:9,made:0}];assert.equal(C.totals(rows).pct,10);assert.equal(C.totals([]).pct,null);assert.equal(C.grouped(rows,'type')[0].attempts,10);
+const json=JSON.stringify({app:'cancha-shooting',version:1,records:rows});assert.equal(C.parseBackup(json).length,2);assert.throws(()=>C.parseBackup(JSON.stringify({app:'cancha-shooting',version:1,records:[{...base,made:9}]})));
+let merge=C.merge(rows,[base,{...base,id:'b',made:1}]);assert.equal(merge.records.length,2);assert.equal(merge.conflicts,1);
+assert.notEqual(C.compareKey(base),C.compareKey({...base,distance:4}));assert.notEqual(C.compareKey(base),C.compareKey({...base,pressure:'Oposición real'}));assert.notEqual(C.compareKey(base),C.compareKey({...base,environment:'Partido'}));
+assert(C.exportCSV([{...base,note:'=SUM(1,2)'}]).includes('"\'=SUM(1,2)"'));console.log('PASS: validación, fechas reales, TL/T2/T3, porcentaje ponderado, respaldo/importación, conflictos, condiciones y neutralización CSV.');

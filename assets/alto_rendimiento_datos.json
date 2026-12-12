@@ -1,0 +1,634 @@
+{
+  "cards": [
+    {
+      "id": "J-M1",
+      "profile": "Juvenil avanzado",
+      "area": "Manejo y separación",
+      "title": "Cambio de ritmo + protección",
+      "how": "Con dos marcas planas a 3–5 m, aproximar controlado, bajar velocidad antes de marca y salir con cambio de ritmo. Alternar mano sin empujar con brazo libre. Volver caminando por fuera.",
+      "progress": "Más fácil: caminar y un cambio frontal. Progresar a una señal variable del compañero, no a encadenar trucos sin leer.",
+      "nohoop": "Sin aro: mismo espacio seguro y un balón. Sin pelota: solo apoyos, no contabilizar manejo real.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "J-M2",
+      "profile": "Juvenil avanzado",
+      "area": "Manejo y pase",
+      "title": "Escape + pase a ventana",
+      "how": "Con compañero: presión guiada de frente, un bote de escape lateral/atrás controlado y pase a mano-objetivo. El defensor no golpea ni persigue por detrás. Solo: marcar dos ventanas visuales y controlar pelota al final, sin lanzar a muebles.",
+      "progress": "Primero espacio amplio; luego defensor puede negar una ventana. Si estás solo no afirmar que entrenás lectura real de un defensor.",
+      "nohoop": "Sin aro: igual. Sin compañero: coordinación y orientación; no reemplaza oposición.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "J-P1",
+      "profile": "Juvenil avanzado",
+      "area": "Pies y recepción",
+      "title": "Recepción, parada y elección",
+      "how": "Autopase bajo o pase de compañero, recibir mirando aro. Defensor guiado muestra mano arriba o da espacio: pase/penetración/tiro según ventaja real. Rotar ángulo y pie de apoyo, sin arrastrar pivote.",
+      "progress": "Iniciar sin salto ni defensor; luego una señal tardía. No imponer el mismo apoyo a todos.",
+      "nohoop": "Sin aro: recibir, orientar y detener balón; no soltar a techo ni registrar un tiro ficticio.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "J-T1",
+      "profile": "Juvenil avanzado",
+      "area": "Tiro tras recepción",
+      "title": "Reubicación corta + catch & shoot",
+      "how": "Desde distancia cómoda, desplazamiento corto a una marca, recibir de compañero o autopase y lanzar equilibrado. Rebotear sin cruzar a otro tirador. Series cortas por intentos, no obligación de convertir.",
+      "progress": "Acercar distancia antes de pedir velocidad. Una consigna técnica por serie; no cambiar mecánica completa entre tiros.",
+      "nohoop": "Sin aro: recepción y coordinación SIN soltar el balón; no genera porcentaje de lanzamiento.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "J-T2",
+      "profile": "Juvenil avanzado",
+      "area": "Tiro tras bote",
+      "title": "Freno, balance y tiro",
+      "how": "Desde 45°, uno o dos botes hacia una marca libre, desacelerar y tirar desde una distancia que no deforme el gesto. Alternar perfiles. El cambio de ritmo crea espacio; no buscar salto máximo.",
+      "progress": "Empezar sin defensor; luego persecución guiada sin contacto. No convertir el ejercicio en piques máximos repetidos.",
+      "nohoop": "Sin aro: bote y frenada equilibrada, sin soltar tiro; registrar solo calidad percibida, no aciertos.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "J-A1",
+      "profile": "Juvenil avanzado",
+      "area": "Finalización",
+      "title": "Dos perfiles + solución cercana",
+      "how": "Alternar derecha e izquierda. Dos o tres intentos cercanos por perfil con apoyos dominados; después defensor guiado ocupa una línea y obliga a elegir salida libre. Sin golpes añadidos ni contacto improvisado.",
+      "progress": "Bajar velocidad o volver a un apoyo si se pierde control. Las soluciones distintas deben respetar pasos y seguridad.",
+      "nohoop": "Sin aro: practicar apoyos lentos y sostener pelota. No equivale a precisión ni finalización con oposición.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "J-A2",
+      "profile": "Juvenil avanzado",
+      "area": "Finalización y descarga",
+      "title": "Penetrar, frenar y soltar",
+      "how": "Con compañero en esquina: desde 45° atacar centro; si aparece ayuda guiada, pase a esquina; si no, finalizar cerca. La esquina sin tiro puede dar pase extra. Detener antes de inventar recolocaciones pendientes del sistema del entrenador.",
+      "progress": "Primero 2c0; después sumar una ayuda guiada que elija cuándo intervenir. No preavisar siempre la misma respuesta.",
+      "nohoop": "Sin aro: bote, parada y pase controlado en lugar seguro; no contabilizar canastas ni afirmar lectura completa.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "J-L1",
+      "profile": "Juvenil avanzado",
+      "area": "Tiro libre",
+      "title": "Rutina breve y repetible",
+      "how": "En línea de libre correspondiente a la cancha/categoría, respirar cómodo, mirar referencia propia y ejecutar sin apuro. Dos tiros y pausa/cambio de rol. Registrar intentos y aciertos, sin castigo por fallo.",
+      "progress": "Si un menor no llega fluido, usar distancia adaptada y registrarla: no comparar con libre reglamentario.",
+      "nohoop": "Sin aro: ensayo sin soltar, no registrar intentos de TL. No cambiar tiempo de preparación para perseguir una estadística.",
+      "dose": "Elegir 1–2 tareas: 3–4 tandas de 20–30 s, con 40–60 s de recuperación/corrección. En tiro, 2–3 series de 4 intentos y pausa. El bloque termina al bajar calidad; sin extras si dobla categoría."
+    },
+    {
+      "id": "M-M1",
+      "profile": "Mayores / primera",
+      "area": "Manejo y separación",
+      "title": "Cambio de ritmo + protección",
+      "how": "Con dos marcas planas a 3–5 m, aproximar controlado, bajar velocidad antes de marca y salir con cambio de ritmo. Alternar mano sin empujar con brazo libre. Volver caminando por fuera.",
+      "progress": "Más fácil: caminar y un cambio frontal. Progresar a una señal variable del compañero, no a encadenar trucos sin leer.",
+      "nohoop": "Sin aro: mismo espacio seguro y un balón. Sin pelota: solo apoyos, no contabilizar manejo real.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    },
+    {
+      "id": "M-M2",
+      "profile": "Mayores / primera",
+      "area": "Manejo y pase",
+      "title": "Escape + pase a ventana",
+      "how": "Con compañero: presión guiada de frente, un bote de escape lateral/atrás controlado y pase a mano-objetivo. El defensor no golpea ni persigue por detrás. Solo: marcar dos ventanas visuales y controlar pelota al final, sin lanzar a muebles.",
+      "progress": "Primero espacio amplio; luego defensor puede negar una ventana. Si estás solo no afirmar que entrenás lectura real de un defensor.",
+      "nohoop": "Sin aro: igual. Sin compañero: coordinación y orientación; no reemplaza oposición.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    },
+    {
+      "id": "M-P1",
+      "profile": "Mayores / primera",
+      "area": "Pies y recepción",
+      "title": "Recepción, parada y elección",
+      "how": "Autopase bajo o pase de compañero, recibir mirando aro. Defensor guiado muestra mano arriba o da espacio: pase/penetración/tiro según ventaja real. Rotar ángulo y pie de apoyo, sin arrastrar pivote.",
+      "progress": "Iniciar sin salto ni defensor; luego una señal tardía. No imponer el mismo apoyo a todos.",
+      "nohoop": "Sin aro: recibir, orientar y detener balón; no soltar a techo ni registrar un tiro ficticio.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    },
+    {
+      "id": "M-T1",
+      "profile": "Mayores / primera",
+      "area": "Tiro tras recepción",
+      "title": "Reubicación corta + catch & shoot",
+      "how": "Desde distancia cómoda, desplazamiento corto a una marca, recibir de compañero o autopase y lanzar equilibrado. Rebotear sin cruzar a otro tirador. Series cortas por intentos, no obligación de convertir.",
+      "progress": "Acercar distancia antes de pedir velocidad. Una consigna técnica por serie; no cambiar mecánica completa entre tiros.",
+      "nohoop": "Sin aro: recepción y coordinación SIN soltar el balón; no genera porcentaje de lanzamiento.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    },
+    {
+      "id": "M-T2",
+      "profile": "Mayores / primera",
+      "area": "Tiro tras bote",
+      "title": "Freno, balance y tiro",
+      "how": "Desde 45°, uno o dos botes hacia una marca libre, desacelerar y tirar desde una distancia que no deforme el gesto. Alternar perfiles. El cambio de ritmo crea espacio; no buscar salto máximo.",
+      "progress": "Empezar sin defensor; luego persecución guiada sin contacto. No convertir el ejercicio en piques máximos repetidos.",
+      "nohoop": "Sin aro: bote y frenada equilibrada, sin soltar tiro; registrar solo calidad percibida, no aciertos.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    },
+    {
+      "id": "M-A1",
+      "profile": "Mayores / primera",
+      "area": "Finalización",
+      "title": "Dos perfiles + solución cercana",
+      "how": "Alternar derecha e izquierda. Dos o tres intentos cercanos por perfil con apoyos dominados; después defensor guiado ocupa una línea y obliga a elegir salida libre. Sin golpes añadidos ni contacto improvisado.",
+      "progress": "Bajar velocidad o volver a un apoyo si se pierde control. Las soluciones distintas deben respetar pasos y seguridad.",
+      "nohoop": "Sin aro: practicar apoyos lentos y sostener pelota. No equivale a precisión ni finalización con oposición.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    },
+    {
+      "id": "M-A2",
+      "profile": "Mayores / primera",
+      "area": "Finalización y descarga",
+      "title": "Penetrar, frenar y soltar",
+      "how": "Con compañero en esquina: desde 45° atacar centro; si aparece ayuda guiada, pase a esquina; si no, finalizar cerca. La esquina sin tiro puede dar pase extra. Detener antes de inventar recolocaciones pendientes del sistema del entrenador.",
+      "progress": "Primero 2c0; después sumar una ayuda guiada que elija cuándo intervenir. No preavisar siempre la misma respuesta.",
+      "nohoop": "Sin aro: bote, parada y pase controlado en lugar seguro; no contabilizar canastas ni afirmar lectura completa.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    },
+    {
+      "id": "M-L1",
+      "profile": "Mayores / primera",
+      "area": "Tiro libre",
+      "title": "Rutina breve y repetible",
+      "how": "En línea de libre correspondiente a la cancha/categoría, respirar cómodo, mirar referencia propia y ejecutar sin apuro. Dos tiros y pausa/cambio de rol. Registrar intentos y aciertos, sin castigo por fallo.",
+      "progress": "Si un menor no llega fluido, usar distancia adaptada y registrarla: no comparar con libre reglamentario.",
+      "nohoop": "Sin aro: ensayo sin soltar, no registrar intentos de TL. No cambiar tiempo de preparación para perseguir una estadística.",
+      "dose": "Elegir 1–3 tareas: 3–4 tandas de 25–40 s, con 45–75 s de recuperación/corrección. En tiro, 2–4 series de 5 intentos y pausa. Ajustar al plan del equipo; no sumar volumen por ser adulto."
+    }
+  ],
+  "routines": [
+    {
+      "id": "J-recepcion",
+      "title": "Recepción y tiro cómodo",
+      "profile": "Juvenil avanzado",
+      "description": "Pase de compañero o autopase, reubicación de un paso, recibir y tirar. Mantener el mismo método al comparar.",
+      "protocol": "J-recepcion-v1",
+      "shots": 32,
+      "sets": [
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 1: 4 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 2: 4 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "20–30",
+      "season": "En temporada: como sustitución técnica acordada; no agregar a la carga completa ni cerca de congestión de partidos. Hacer menos series o ninguna si no recupera.",
+      "vacation": "Vacaciones: después de pausa anual real, 1–2 encuentros no consecutivos si está recuperado y el entrenador coordina."
+    },
+    {
+      "id": "J-bote",
+      "title": "Freno y tiro tras bote",
+      "profile": "Juvenil avanzado",
+      "description": "Uno o dos botes, frenada equilibrada y tiro. Alternar mano de inicio. No es test de condición física.",
+      "protocol": "J-bote-v1",
+      "shots": 24,
+      "sets": [
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 1: 4 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 2: 4 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "20–30",
+      "season": "En temporada: como sustitución técnica acordada; no agregar a la carga completa ni cerca de congestión de partidos. Hacer menos series o ninguna si no recupera.",
+      "vacation": "Vacaciones: después de pausa anual real, 1–2 encuentros no consecutivos si está recuperado y el entrenador coordina."
+    },
+    {
+      "id": "J-exterior",
+      "title": "Exterior según capacidad",
+      "profile": "Juvenil avanzado",
+      "description": "Solo si existe técnica estable desde la línea de tres correspondiente y el entrenador lo autoriza. Si exige compensaciones, usar T2 más cerca y cambiar protocolo: NO anotarlo como triple.",
+      "protocol": "J-exterior-v1",
+      "shots": 32,
+      "sets": [
+        {
+          "type": "T3",
+          "zone": "Frontal",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Frontal",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina derecha",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina derecha",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina izquierda",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina izquierda",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 1: 4 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 2: 4 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "20–30",
+      "season": "En temporada: como sustitución técnica acordada; no agregar a la carga completa ni cerca de congestión de partidos. Hacer menos series o ninguna si no recupera.",
+      "vacation": "Vacaciones: después de pausa anual real, 1–2 encuentros no consecutivos si está recuperado y el entrenador coordina."
+    },
+    {
+      "id": "J-control",
+      "title": "Control comparable de tiro",
+      "profile": "Juvenil avanzado",
+      "description": "Prueba técnica submáxima: mismas marcas, distancia, balón, aro, pasador/autopase, estado y presión. No comparar porcentajes obtenidos con protocolos distintos.",
+      "protocol": "J-control-v1",
+      "shots": 32,
+      "sets": [
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 4,
+          "instruction": "Serie 1: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 4,
+          "instruction": "Serie 2: 4 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 1: 4 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 4,
+          "instruction": "Serie de libres 2: 4 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "20–30",
+      "season": "En temporada: como sustitución técnica acordada; no agregar a la carga completa ni cerca de congestión de partidos. Hacer menos series o ninguna si no recupera.",
+      "vacation": "Vacaciones: después de pausa anual real, 1–2 encuentros no consecutivos si está recuperado y el entrenador coordina."
+    },
+    {
+      "id": "M-recepcion",
+      "title": "Recepción y tiro cómodo",
+      "profile": "Mayores / primera",
+      "description": "Pase de compañero o autopase, reubicación de un paso, recibir y tirar. Mantener el mismo método al comparar.",
+      "protocol": "M-recepcion-v1",
+      "shots": 40,
+      "sets": [
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 1: 5 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 2: 5 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "25–40",
+      "season": "En temporada: 0–1 encuentro complementario según práctica/partido del equipo; preferir integrar o sustituir trabajo. No hay frecuencia obligatoria.",
+      "vacation": "Fuera de temporada: después de descanso, 1–3 encuentros no consecutivos según tolerancia y plan individual. No son deberes diarios."
+    },
+    {
+      "id": "M-bote",
+      "title": "Freno y tiro tras bote",
+      "profile": "Mayores / primera",
+      "description": "Uno o dos botes, frenada equilibrada y tiro. Alternar mano de inicio. No es test de condición física.",
+      "protocol": "M-bote-v1",
+      "shots": 30,
+      "sets": [
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 1: 5 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 2: 5 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "25–40",
+      "season": "En temporada: 0–1 encuentro complementario según práctica/partido del equipo; preferir integrar o sustituir trabajo. No hay frecuencia obligatoria.",
+      "vacation": "Fuera de temporada: después de descanso, 1–3 encuentros no consecutivos según tolerancia y plan individual. No son deberes diarios."
+    },
+    {
+      "id": "M-exterior",
+      "title": "Exterior según capacidad",
+      "profile": "Mayores / primera",
+      "description": "Solo si existe técnica estable desde la línea de tres correspondiente y el entrenador lo autoriza. Si exige compensaciones, usar T2 más cerca y cambiar protocolo: NO anotarlo como triple.",
+      "protocol": "M-exterior-v1",
+      "shots": 40,
+      "sets": [
+        {
+          "type": "T3",
+          "zone": "Frontal",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Frontal",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina derecha",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina derecha",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina izquierda",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T3",
+          "zone": "Esquina izquierda",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 1: 5 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 2: 5 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "25–40",
+      "season": "En temporada: 0–1 encuentro complementario según práctica/partido del equipo; preferir integrar o sustituir trabajo. No hay frecuencia obligatoria.",
+      "vacation": "Fuera de temporada: después de descanso, 1–3 encuentros no consecutivos según tolerancia y plan individual. No son deberes diarios."
+    },
+    {
+      "id": "M-control",
+      "title": "Control comparable de tiro",
+      "profile": "Mayores / primera",
+      "description": "Prueba técnica submáxima: mismas marcas, distancia, balón, aro, pasador/autopase, estado y presión. No comparar porcentajes obtenidos con protocolos distintos.",
+      "protocol": "M-control-v1",
+      "shots": 40,
+      "sets": [
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "Frontal",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° derecho",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 5,
+          "instruction": "Serie 1: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "T2",
+          "zone": "45° izquierdo",
+          "attempts": 5,
+          "instruction": "Serie 2: 5 intentos; pausar 30–60 s, recuperar o cambiar rol."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 1: 5 intentos; pausa libre, sin castigo."
+        },
+        {
+          "type": "TL",
+          "zone": "Libre",
+          "attempts": 5,
+          "instruction": "Serie de libres 2: 5 intentos; pausa libre, sin castigo."
+        }
+      ],
+      "minutes": "25–40",
+      "season": "En temporada: 0–1 encuentro complementario según práctica/partido del equipo; preferir integrar o sustituir trabajo. No hay frecuencia obligatoria.",
+      "vacation": "Fuera de temporada: después de descanso, 1–3 encuentros no consecutivos según tolerancia y plan individual. No son deberes diarios."
+    }
+  ],
+  "profiles": [
+    "Juvenil avanzado",
+    "Mayores / primera"
+  ]
+}

@@ -1,143 +1,81 @@
-# 🏀 Cancha 2027 — GitHub + Streamlit
+# 🏀 Cancha 2027 — Todo público
 
-Portal público para jugadores y visor de 540 sesiones con acceso de entrenador por contraseña.
+Aplicación lista para un repositorio **público de GitHub** y una app **pública de Streamlit Community Cloud**. Sin contraseña ni configuración de Secrets.
 
-**Estado de entrega:** preparado y probado localmente. Este paquete NO está subido a tu cuenta de GitHub ni publicado en tu cuenta de Streamlit. La vista previa de Arena es temporal, no la dirección definitiva para los QR.
+**Nuevo: Jugadores → Alto rendimiento**, con perfiles juveniles y mayores, técnica individual y app/Excel de lanzamiento. Instrucciones completas en [ALTO_RENDIMIENTO.md](ALTO_RENDIMIENTO.md).
 
-## 1. Qué incluye
+## Qué puede abrir cualquiera
 
-- Portal individual: 32 fichas y 16 recorridos, U11/U13/U15/U17, con/sin aro, vacaciones/temporada.
-- Área de entrenador: visor v2 de 540 sesiones, filtros, exportación JSON y diagramas tácticos por pasos.
-- Generador de 5 QR (general + cuatro categorías), con selección de momento/material y descarga ZIP.
-- Contraseña configurada en **Secrets de Streamlit**, no en GitHub.
-- Sin listas de jugadores, datos de salud, informes de investigación ni enlaces privados de Drive.
+- **Jugadores / Formación:** 32 fichas y 16 recorridos, por categoría, momento y material.
+- **Jugadores / Alto rendimiento:** 16 fichas avanzadas, 8 rutinas y registro de tiro con estadísticas, mapa y evolución. Los registros personales se guardan en el navegador, no se hacen públicos ni se envían al servidor. Exportación JSON/CSV; Excel independiente incluido.
+- **Planificación:** las 540 sesiones, diagramas por pasos, filtros y exportación JSON.
+- **Documentos:** PDF y Word del proyecto, guía para familias y biblioteca individual; dos presentaciones PowerPoint y Excel con sesiones/plantillas vacías de seguimiento.
+- **QR:** generación de códigos públicos con la URL definitiva que ingreses.
 
-**No es toda la app histórica:** no migra guardados ni incluye todas sus funciones de edición/PWA. Streamlit requiere internet; este despliegue no funciona como una PWA offline. Los objetivos, fechas y cargas siguen siendo propuestas. No se completaron por suposición las reglas tácticas pendientes.
+**Cualquiera podrá ver, descargar y copiar todo lo que subas a este repositorio.** No hay un área privada. La app no exige cuenta propia ni almacena registros personales en el servidor. El módulo de lanzamiento guarda series en el navegador, sin nombres, cuando permite almacenamiento; otra persona que use ese navegador puede verlas. Respaldo JSON obligatorio para traslado o recuperación. No hay sincronización en nube.
 
-## 2. Antes de empezar: privacidad
+No se incluyen informes con enlaces privados de Drive, listas de jugadores, cobros, evaluaciones reales ni datos médicos. No subas las planillas una vez completadas con datos personales. Este despliegue no necesita acceso a tu Drive ni cambia sus permisos.
 
-### El repositorio debe ser PRIVADO
+## Publicar desde cero
 
-La aplicación pide contraseña antes de enviar el visor docente al navegador. Pero el archivo `assets/entrenador.html` contiene las sesiones: **si el repositorio fuera público, cualquiera podría leerlas desde GitHub**.
+1. Descomprimí `Cancha_GitHub_Streamlit_Publico.zip`.
+2. En GitHub creá un repositorio y marcá **Public**.
+3. Subí el contenido descomprimido, no el ZIP. `app.py` debe quedar en la raíz del repositorio.
+4. Verificá que se hayan cargado `assets/`, `documentos/`, `requirements.txt` y `.streamlit/config.toml`. Los archivos que empiezan con punto pueden estar ocultos; si no se subieron, crealos desde **Add file → Create new file** con su nombre/ruta exactos.
+5. Entrá a **https://share.streamlit.io/** y elegí **Create app**.
+6. Seleccioná el repositorio, su rama principal y como archivo de entrada **`app.py`**.
+7. En Advanced settings, usá Python **3.13** si está disponible. **No hace falta configurar Secrets ni contraseña.**
+8. Elegí **Deploy**, esperá la instalación y abrí la URL real asignada.
+9. En acceso/Sharing de Streamlit, comprobá que la app sea pública. Probala desde ventana privada o desde otro teléfono.
 
-La contraseña protege la interfaz de la app, no cifra los archivos ni impide que una persona autorizada copie o exporte contenido. Es una clave compartida, no cuentas individuales. No usar este esquema para datos personales o médicos de menores.
+### Si ya habías subido la versión con contraseña
 
-El código no necesita conexión a Drive. No subas el ZIP original del proyecto, documentos privados, credenciales, `.env` ni un `secrets.toml` real.
+Reemplazá su contenido por esta versión y confirmá los cambios en la rama desplegada. Eliminá el ejemplo de secretos anterior y los tests anteriores, si quedaron. `app.py` ya no consulta `COACH_PASSWORD` ni muestra formulario de acceso. Podés borrar ese secreto del panel de Streamlit porque dejó de utilizarse.
 
-## 3. Subir a GitHub desde el navegador
+No subas tu archivo local `.streamlit/secrets.toml`, aunque la app nueva no lo use. Comprobá que los archivos de la nueva carpeta estén en la raíz correcta y que Streamlit despliegue esa rama. Reutilizar el mismo despliegue puede conservar la URL, pero siempre probala.
 
-1. Descargá y descomprimí `Cancha_GitHub_Streamlit.zip` en tu computadora.
-2. En GitHub elegí **New repository**.
-3. Elegí un nombre propio, por ejemplo `cancha-2027`, y marcá **Private**. Creá el repositorio. No hace falta agregar otro README inicial.
-4. En el repositorio: **Add file → Upload files**. Subí el **contenido descomprimido**, no el ZIP ni una carpeta exterior adicional.
-5. Confirmá la carga con **Commit changes** en la rama principal. Si GitHub te propone el nombre `main`, mantenelo.
-6. Verificá la estructura que aparece abajo. `app.py` debe estar en la raíz del repositorio.
+## Generar los QR definitivos
 
-Las carpetas/archivos que empiezan con punto pueden quedar ocultos en el explorador. Si no se cargaron `.streamlit/config.toml` o `.gitignore`, crealos desde **Add file → Create new file** usando esos nombres exactos y copiando el contenido del paquete. El ejemplo de secretos es opcional; nunca subir un secreto real.
+1. Abrí **QR** en el menú de la app publicada.
+2. Pegá la URL real de Streamlit, sin parámetros ni fragmentos.
+3. Elegí temporada/vacaciones y con/sin aro.
+4. Descargá el ZIP con un QR general, uno por categoría y el listado de destinos.
+5. Escaneá los cinco desde otro teléfono antes de imprimir.
+
+No usar el enlace de GitHub ni la vista temporal de Arena como destino. Si cambia la URL pública, regenerá los QR. No se generaron códigos definitivos porque todavía no hay URL publicada en tu cuenta.
+
+## Archivos
 
 ```text
 app.py
 requirements.txt
 README.md
 .gitignore
-.streamlit/
-    config.toml
-    secrets.toml.example    ← solo ejemplo, no clave activa
-assets/
-    portal.html
-    entrenador.html
-tests/
-    test_app.py
+.streamlit/config.toml
+assets/portal.html
+assets/entrenador.html
+documentos/...
+tests/test_public.py
 ```
 
-No cambies el repositorio a público para resolver un error de autorización. Si Streamlit no accede al repositorio privado, revisá los permisos de la integración GitHub/Streamlit.
-
-## 4. Publicar en Streamlit Community Cloud
-
-1. Entrá a **https://share.streamlit.io/** e iniciá sesión en tu cuenta.
-2. Autorizá a Streamlit a leer el repositorio **privado** que acabás de crear. Puede requerir habilitar acceso a repositorios privados u obtener autorización de la organización, según la cuenta.
-3. Elegí **Create app** y la opción de desplegar desde un repositorio.
-4. Seleccioná tu repositorio, la rama principal y como **Main file path** escribí exactamente:
-
-```text
-app.py
-```
-
-5. En **Advanced settings**, elegí Python **3.13** si está disponible (versión probada: 3.13) y abrí **Secrets**.
-6. Agregá una clave `COACH_PASSWORD`, con un valor propio aleatorio de al menos 16 caracteres. Ideal: 24 o más generados por un gestor de contraseñas. Formato TOML: nombre de clave, signo igual y valor entre comillas.
-7. No uses el valor de `secrets.toml.example`: empieza con `CAMBIAR_` y la aplicación lo rechaza deliberadamente. No pegues la clave en el chat ni la guardes en el README o el repositorio.
-8. Guardá los secretos y elegí **Deploy**. Esperá a que termine la instalación.
-9. Copiá la URL real que Streamlit te asigne. No hay ninguna dirección definitiva creada de antemano en este paquete.
-
-### Visibilidad de la app y del repositorio: son cosas diferentes
-
-Para que las familias entren sin invitación individual, la **app** debe permitir acceso público desde su configuración de acceso/Sharing. El **repositorio de GitHub sigue privado**. El área de entrenador conserva su contraseña dentro de esa app.
-
-Si el panel de tu cuenta no permite esta combinación, detené la publicación y revisá las opciones de acceso de la cuenta: no hagas público el repositorio como atajo.
-
-Si no configuraste la contraseña, el portal de jugadores funciona, pero el área de entrenador permanece cerrada. La app falla de forma cerrada en ese caso: no muestra el visor docente sin clave configurada.
-
-## 5. Probar antes de compartir
-
-Desde una ventana privada o un teléfono que no tenga tu sesión de administrador:
-
-- Abrir la URL: debe aparecer **Jugadores**, sin contraseña.
-- Elegir categoría, momento y material. Verificar que hay 8 fichas para esa categoría.
-- Elegir **Entrenador**: debe pedir contraseña, sin mostrar las 540 sesiones.
-- Ingresar una clave incorrecta: no debe dar acceso.
-- Ingresar la clave correcta: deben aparecer las pestañas de sesiones y QR.
-- Cerrar sesión: debe volver a pedir clave.
-- Probar la navegación en celular y los enlaces de video que efectivamente quieras usar.
-
-La app usa sesiones, no un «recordarme» persistente. Reinicios o desconexiones pueden requerir volver a ingresar. No hay base de datos ni almacenamiento de registros personales.
-
-## 6. Crear los QR reales
-
-1. Entrá al área **Entrenador** y autenticá.
-2. Abrí la pestaña **Generar QR**.
-3. Pegá la URL real de tu app publicada, sin parámetros (`?`) ni fragmentos (`#`). No uses un enlace de GitHub ni la vista previa de Arena.
-4. Elegí **temporada/vacaciones** y **con/sin aro**.
-5. Descargá el ZIP: contiene un PNG general, uno por categoría y `destinos.json`.
-6. Escaneá los cinco desde otro teléfono sin sesión del entrenador antes de imprimirlos o distribuirlos.
-
-Los enlaces usan parámetros como `vista`, `categoria`, `momento` y `material`; abren el portal público con la selección correspondiente. Nunca incluyen la contraseña. Para entregar recorridos con materiales o momentos distintos, volvé a generar el paquete con otra selección.
-
-Opcional: agregá `PUBLIC_BASE_URL` en Secrets con la URL definitiva para no tener que escribirla cada vez. Si cambia el dominio, regenerá y volvé a probar los QR.
-
-El generador no publica nada ni comprueba automáticamente el escaneo en un teléfono. Rechaza localhost, vistas temporales de Arena y enlaces privados de Drive.
-
-## 7. Probar en tu computadora (opcional)
-
-Desde la carpeta del proyecto, con Python 3.13:
+## Ejecutar y probar localmente
 
 ```bash
-python -m venv .venv
-# Activar .venv según tu sistema operativo.
 python -m pip install -r requirements.txt
 streamlit run app.py
-```
-
-Para probar el acceso docente localmente, copiá el ejemplo a `.streamlit/secrets.toml` y reemplazá el valor por una clave propia. **Ese archivo nunca se sube a GitHub**: está incluido en `.gitignore`.
-
-Pruebas automatizadas incluidas:
-
-```bash
 python -m unittest discover -s tests -v
+# Opcional, si tenés Node.js:
+node tests/test_shooting_core.cjs
 ```
 
-## 8. Actualizaciones y límites
+Versión probada: Python 3.13 y Streamlit 1.68.0.
 
-- Modificá los archivos y confirmá cambios en la rama desplegada; verificá el estado de la app y reiniciala desde el panel si hace falta.
-- Los cambios a Secrets se hacen en Streamlit, no en GitHub. Si una contraseña se expone, cambiala de inmediato; eliminarla del último commit no borra el historial.
-- Mantener el mismo despliegue y URL ayuda a conservar los QR. No prometer disponibilidad permanente: el servicio puede tener reinicios, suspensión o límites propios.
-- La pausa tras cinco claves erróneas es por sesión y se puede eludir abriendo otra; no es un sistema global de defensa contra ataques.
-- El contenido propio del visor y del portal no depende de CDNs. Los videos externos sí requieren acceso a sus sitios.
-- El portal no registra nombres, esfuerzo ni datos de salud. Los registros personales se mantienen fuera de esta app.
-- La contraseña no sirve para separar varios entrenadores con permisos distintos ni identificar quién descargó contenido.
+## Alcance
 
-## Documentación oficial consultada
+La planificación conserva sus límites: días/fixture/reglamento/edades y cargas deben confirmarse; Ameba, ayuda por fondo y saques no se completaron por suposición. Los documentos pueden mencionar la organización privada del paquete original: eso no significa que esta app o repositorio tengan áreas ocultas. Los informes de fuentes privadas simplemente no se distribuyen aquí.
 
-- Despliegue: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app
-- Gestión de secretos: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management
+La app histórica no se sobrescribió ni migró. Este proyecto ofrece visor de sesiones, biblioteca y documentos, no todas las funciones de edición y PWA anteriores. Streamlit necesita internet y puede tener reinicios o límites de disponibilidad. No hay guardado de registros personales en el servidor; los registros del módulo de tiro viven en el navegador. Descargar la app HTML o cambiar de dominio no los traslada: exportar e importar JSON.
 
-No se incluyeron credenciales reales ni se hicieron cambios en tus cuentas de GitHub, Streamlit o Drive.
+**Estado:** paquete preparado y probado localmente; no subido ni desplegado en tus cuentas desde esta sesión.
+
+Documentación oficial: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app

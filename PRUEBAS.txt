@@ -1,6 +1,8 @@
-CANCHA STREAMLIT — VALIDACIÓN LOCAL
-Python 3.13 / Streamlit 1.68.0.
-7 pruebas automáticas aprobadas: portal sin secretos, entrenador cerrado sin secretos, clave incorrecta/correcta/cierre, selección QR, parámetros inválidos, generación QR y exclusión de enlaces privados.
-Navegador: portal público con 8 fichas y recorrido desde parámetros; acceso docente sin secreto cerrado y sin iframe de sesiones.
-No hay publicación en cuentas del usuario ni URL final verificada.
-No hay contraseña real de producción en este paquete.
+CANCHA PÚBLICO + ALTO RENDIMIENTO — VALIDACIÓN
+4 pruebas Streamlit aprobadas: áreas abiertas, navegación de programas, enlaces, exclusión de fuentes privadas/secretos.
+Cálculos JS: fechas reales, TL/T2/T3, 0/0 sin dato, porcentaje ponderado, validación, respaldo, conflictos y neutralización CSV.
+Navegador: 16 fichas / 8 rutinas; carga, edición, borrado y recálculo; mapa y porcentajes; importación sin duplicados; JSON descargable; móvil 390 px sin desborde.
+Persistencia comprobada al recargar HTML y Streamlit y al cambiar de área.
+Almacenamiento bloqueado: se informa modo memoria, sin prometer persistencia.
+Planilla: en blanco, 2000 filas y 200 sesiones, fórmulas/validaciones verificadas; requiere recálculo por Excel/software compatible. No se precalcularon resultados.
+No hay publicación en cuentas del usuario ni URL final verificada. No hay datos personales ni registros de prueba en la aplicación distribuida.

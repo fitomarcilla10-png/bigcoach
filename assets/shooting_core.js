@@ -1,0 +1,18 @@
+/* Cancha: cálculos y validación sin red, DOM ni dependencias. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.ShootingCore=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';
+const profiles=['Juvenil avanzado','Mayores / primera'];
+const types=['TL','T2','T3'];
+const zones=['Libre','Frontal','45° derecho','45° izquierdo','Esquina derecha','Esquina izquierda','Cercano derecho','Cercano izquierdo'];
+function realDate(v){if(typeof v!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(v))return false;const d=new Date(v+'T12:00:00Z');return !isNaN(d)&&d.toISOString().slice(0,10)===v&&v>='2000-01-01'&&v<='2100-12-31';}
+function str(v,max){return typeof v==='string'&&v.length>0&&v.length<=max;}
+function valid(r){return !!r&&str(r.id,100)&&realDate(r.date)&&str(r.session,60)&&profiles.includes(r.profile)&&['Práctica','Partido'].includes(r.environment)&&str(r.protocol,60)&&['Fresco','Después del trabajo habitual'].includes(r.state)&&['Sin oposición','Oposición guiada','Oposición real'].includes(r.pressure)&&types.includes(r.type)&&zones.includes(r.zone)&&Number.isFinite(r.distance)&&r.distance>=0&&r.distance<=15&&Number.isInteger(r.attempts)&&r.attempts>=1&&r.attempts<=1000&&Number.isInteger(r.made)&&r.made>=0&&r.made<=r.attempts&&(r.type!=='TL'||r.zone==='Libre')&&(r.type==='TL'||r.zone!=='Libre')&&(r.note===undefined||typeof r.note==='string'&&r.note.length<=180);}
+function totals(rows){const attempts=rows.reduce((a,r)=>a+r.attempts,0),made=rows.reduce((a,r)=>a+r.made,0);return {attempts,made,missed:attempts-made,pct:attempts?made/attempts*100:null};}
+function grouped(rows,key){const m=new Map();for(const r of rows){const k=typeof key==='function'?key(r):r[key];if(!m.has(k))m.set(k,[]);m.get(k).push(r)}return Array.from(m,([key,data])=>({key,...totals(data)}));}
+function csvCell(v){let s=String(v??'');if(/^[\s]*[=+@-]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}
+function exportCSV(rows){const fields=['date','session','profile','environment','protocol','state','pressure','type','zone','distance','attempts','made','note'];return '\ufeff'+fields.map(csvCell).join(';')+'\r\n'+rows.map(r=>fields.map(k=>csvCell(r[k])).join(';')).join('\r\n');}
+function parseBackup(text){if(text.length>8000000)throw Error('Archivo demasiado grande (máximo 8 MB).');const obj=JSON.parse(text);if(!obj||obj.app!=='cancha-shooting'||obj.version!==1||!Array.isArray(obj.records)||obj.records.length>10000)throw Error('Formato de respaldo no reconocido o más de 10.000 series.');if(!obj.records.every(valid))throw Error('Hay fechas, campos o aciertos/intentos inválidos; no se importó nada.');return obj.records.map(r=>({id:r.id,date:r.date,session:r.session,profile:r.profile,environment:r.environment,protocol:r.protocol,state:r.state,pressure:r.pressure,type:r.type,zone:r.zone,distance:r.distance,attempts:r.attempts,made:r.made,note:r.note||''}));}
+function merge(existing,incoming){const m=new Map(existing.map(r=>[r.id,r]));let conflicts=0;for(const r of incoming){if(m.has(r.id)){if(JSON.stringify(m.get(r.id))!==JSON.stringify(r))conflicts++;}else m.set(r.id,r)}if(m.size>10000)throw Error('Se superarían 10.000 series. Exportá y archivá antes de continuar.');return {records:Array.from(m.values()),conflicts};}
+function compareKey(r){return JSON.stringify([r.profile,r.environment,r.protocol,r.state,r.pressure,r.type,r.zone,r.distance]);}
+return {profiles,types,zones,realDate,valid,totals,grouped,exportCSV,parseBackup,merge,compareKey};
+});
