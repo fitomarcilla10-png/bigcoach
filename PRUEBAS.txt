@@ -1,0 +1,6 @@
+CANCHA STREAMLIT — VALIDACIÓN LOCAL
+Python 3.13 / Streamlit 1.68.0.
+7 pruebas automáticas aprobadas: portal sin secretos, entrenador cerrado sin secretos, clave incorrecta/correcta/cierre, selección QR, parámetros inválidos, generación QR y exclusión de enlaces privados.
+Navegador: portal público con 8 fichas y recorrido desde parámetros; acceso docente sin secreto cerrado y sin iframe de sesiones.
+No hay publicación en cuentas del usuario ni URL final verificada.
+No hay contraseña real de producción en este paquete.
